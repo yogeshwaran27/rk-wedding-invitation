@@ -11,6 +11,9 @@ const images = [
   '/carousel/_Y2A8494.JPG.jpeg',
   '/carousel/_Y2A8576.JPG.jpeg',
   '/carousel/_Y2A8720.JPG.jpeg',
+  '/carousel/1000337829.jpg.jpeg',
+  '/carousel/1000337817.jpg.jpeg',
+  '/carousel/1000337811.jpg.jpeg'
 ]
 
 const slideVariants = {
