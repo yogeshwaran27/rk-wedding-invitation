@@ -277,7 +277,7 @@ export default function EnvelopeIntro({ onReveal, onComplete, onStartMusic }) {
                   letterSpacing: '0.06em',
                 }}
               >
-                07 September 2026
+                6 & 7 September
               </p>
             </motion.div>
 

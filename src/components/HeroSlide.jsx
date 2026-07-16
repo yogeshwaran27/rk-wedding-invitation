@@ -131,16 +131,31 @@ export default function HeroSlide({ enter = false }) {
           }}
         >
            
-          <motion.div variants={fadeUp}>
+          <motion.div variants={fadeUp} style={{ overflow: 'visible' }}>
             <span
               className="script gold-shimmer"
               style={{
-                fontSize: 'clamp(2.5rem, 11vw, 3.35rem)',
+                fontSize: 'clamp(2.15rem, 9vw, 2.85rem)',
                 display: 'block',
+                lineHeight: 1.45,
+                padding: '0.12em 0.2em',
+                overflow: 'visible',
               }}
             >
               Bharath
             </span>
+            <p
+              style={{
+                marginTop: 2,
+                fontFamily: 'EB Garamond, serif',
+                fontSize: 13,
+                letterSpacing: '0.06em',
+                color: 'rgba(253,248,240,0.62)',
+                lineHeight: 1.35,
+              }}
+            >
+              S/o R Kumaran &amp; K Vijaya
+            </p>
           </motion.div>
 
           <motion.p
@@ -150,22 +165,37 @@ export default function HeroSlide({ enter = false }) {
               fontFamily: 'Cormorant Garamond, serif',
               fontSize: 13,
               letterSpacing: '0.38em',
-              margin: '10px 0',
+              margin: '12px 0',
             }}
           >
             — and —
           </motion.p>
 
-          <motion.div variants={fadeUp}>
+          <motion.div variants={fadeUp} style={{ overflow: 'visible' }}>
             <span
               className="script gold-shimmer"
               style={{
-                fontSize: 'clamp(2.5rem, 11vw, 3.35rem)',
+                fontSize: 'clamp(2.15rem, 9vw, 2.85rem)',
                 display: 'block',
+                lineHeight: 1.45,
+                padding: '0.12em 0.2em',
+                overflow: 'visible',
               }}
             >
               Gayathri
             </span>
+            <p
+              style={{
+                marginTop: 2,
+                fontFamily: 'EB Garamond, serif',
+                fontSize: 13,
+                letterSpacing: '0.06em',
+                color: 'rgba(253,248,240,0.62)',
+                lineHeight: 1.35,
+              }}
+            >
+              D/o M Venkatesan &amp; V Meena
+            </p>
           </motion.div>
 
           <motion.div
@@ -178,7 +208,7 @@ export default function HeroSlide({ enter = false }) {
                 'linear-gradient(90deg, transparent, rgba(240,208,128,0.7), transparent)',
             }}
           />
- <motion.p
+          <motion.p
             variants={fadeUp}
             style={{
               fontFamily: 'EB Garamond, serif',
@@ -189,22 +219,6 @@ export default function HeroSlide({ enter = false }) {
             }}
           >
             Warmly invite you to celebrate our wedding
-          </motion.p>
-          
-          <motion.p
-            variants={fadeUp}
-            style={{
-              marginTop: 14,
-              fontFamily: 'EB Garamond, serif',
-              fontSize: 12,
-              letterSpacing: '0.05em',
-              color: 'rgba(253,248,240,0.58)',
-              lineHeight: 1.55,
-            }}
-          >
-            R. K. Bharath · B.E. · R.K. Hydraulics, Katpadi
-            <br />
-            V. Gayathri · B.Sc. (Nursing) · AGS Health, Vellore
           </motion.p>
         </motion.div>
 

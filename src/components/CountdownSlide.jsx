@@ -97,7 +97,7 @@ export default function CountdownSlide() {
               fontWeight: 600,
             }}
           >
-            07 September 2026
+            6 & 7 September
           </motion.h2>
 
           <motion.p

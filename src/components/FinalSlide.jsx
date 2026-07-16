@@ -168,7 +168,7 @@ export default function FinalSlide() {
               marginBottom: 10,
             }}
           >
-            07 September 2026
+            6 & 7 September
           </motion.p>
           <motion.p
             variants={fadeUp}
